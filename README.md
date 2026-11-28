@@ -1,5 +1,7 @@
 # Cwlwm Field Operations
 
+**Project overview:** [Cwlwm Field Operations case study](https://cwlwmsystems.com/work/cwlwm-field-operations) on the Cwlwm Systems website. This describes the architecture and documented development checkpoint; it is not a public SaaS availability announcement.
+
 **Current release:** `v1.1.0`  
 **Current development checkpoint:** Phase 14 - Security & Audit Administration  
 **Stack:** Next.js 15, React 19, TypeScript, Supabase, Vercel  
